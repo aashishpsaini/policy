@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Literally! — a friend's challenge</title>
+<meta property="og:title" content="Can you guess this saying from the picture?">
+<meta property="og:description" content="A friend sent you a saying, drawn literally. Tap the words in order to name it.">
+<style>
+  :root { color-scheme: light; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #3b2a1a; background: linear-gradient(#ffe7c2, #ffd3a1); text-align: center;
+  }
+  main { max-width: 420px; padding: 32px 22px; }
+  .art { font-size: 64px; line-height: 1; margin-bottom: 12px; }
+  h1 { font-size: 1.6rem; margin: 0 0 8px; }
+  p { margin: 0 0 22px; color: #6b4f33; }
+  a.btn {
+    display: block; margin: 0 auto 12px; padding: 15px 20px; border-radius: 18px;
+    font-weight: 700; font-size: 1.1rem; text-decoration: none; color: #fff;
+    background: #ff8a3d; box-shadow: 0 4px 0 #d96a22;
+  }
+  a.alt { background: #fff; color: #3b2a1a; box-shadow: 0 4px 0 #e6c49b; }
+  small { display: block; margin-top: 20px; color: #8a6c4c; }
+  small a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <div class="art">🐱👜❓</div>
+  <h1 id="t">A friend challenged you!</h1>
+  <p id="b">They solved a saying from a funny, literal picture. Can you name it too?</p>
+  <a class="btn" id="open" href="#">Open in Literally!</a>
+  <a class="btn alt" id="get" href="#">Get it on Google Play</a>
+  <small><a href="../">Privacy policy</a></small>
+</main>
+<script>
+// No cookies, no trackers: this page only turns ?k=<lang.id> into the app's own link.
+(function () {
+  var PKG = "com.sainilabs.literally";
+  var q = new URLSearchParams(location.search).get("k") || "";
+  var key = /^[a-z]{2}\.[a-z0-9_]{1,48}$/.test(q) ? q : "";
+  var lang = key ? key.slice(0, 2) : "";
+  // The install carries the saying (utm_content), so the game can open it on first launch.
+  var ref = "utm_source=challenge&utm_medium=" + (lang || "web") + (key ? "&utm_content=" + key : "");
+  var play = "https://play.google.com/store/apps/details?id=" + PKG + "&referrer=" + encodeURIComponent(ref);
+  var app = "intent://s/" + key + "#Intent;scheme=literally;package=" + PKG +
+            ";S.browser_fallback_url=" + encodeURIComponent(play) + ";end";
+
+  var copy = {
+    pt: ["Um amigo te desafiou!", "Ele resolveu um ditado a partir de um desenho engraçado, ao pé da letra. Você consegue também?", "Abrir no Ao Pé da Letra", "Baixar no Google Play"],
+    de: ["Du wurdest herausgefordert!", "Jemand hat eine Redensart aus einem lustigen, wörtlichen Bild erraten. Schaffst du das auch?", "In Wörtlich! öffnen", "Bei Google Play holen"],
+    fr: ["Un ami te lance un défi !", "Il a deviné une expression grâce à un dessin drôle, pris au pied de la lettre. Et toi ?", "Ouvrir Au Pied de la Lettre", "Disponible sur Google Play"],
+    es: ["¡Un amigo te reta!", "Adivinó un refrán a partir de un dibujo divertido, al pie de la letra. ¿Puedes tú también?", "Abrir Al Pie de la Letra", "Disponible en Google Play"]
+  };
+  var ui = (navigator.language || "en").slice(0, 2).toLowerCase();
+  var c = copy[ui];
+  if (c) {
+    document.documentElement.lang = ui;
+    document.getElementById("t").textContent = c[0];
+    document.getElementById("b").textContent = c[1];
+    document.getElementById("open").textContent = c[2];
+    document.getElementById("get").textContent = c[3];
+  }
+
+  var android = /Android/i.test(navigator.userAgent);
+  var open = document.getElementById("open");
+  document.getElementById("get").href = play;
+  if (android && key) {
+    open.href = app;
+    location.replace(app);  // straight into the game, or to Play if it is missing
+  } else {
+    open.style.display = "none";
+  }
+})();
+</script>
+</body>
+</html>

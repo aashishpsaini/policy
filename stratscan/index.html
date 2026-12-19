@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StratScan · Privacy policy</title>
+<style>
+:root{--bg:#fff;--fg:#14201d;--muted:#56645f;--line:#dfe7e4;--accent:#0f7f59;--card:#f3f7f5}
+@media (prefers-color-scheme:dark){:root:not(.light){--bg:#0b1412;--fg:#e8eeec;--muted:#93a39e;--line:#22302c;--accent:#3ddc97;--card:#121f1b}}
+html.dark{--bg:#0b1412;--fg:#e8eeec;--muted:#93a39e;--line:#22302c;--accent:#3ddc97;--card:#121f1b}
+html{background:var(--bg)}
+body{font:16px/1.6 -apple-system,BlinkMacSystemFont,Roboto,"Segoe UI",sans-serif;background:var(--bg);color:var(--fg);max-width:760px;margin:0 auto;padding:20px 18px 56px}
+h1{font-size:1.55em;line-height:1.25;margin:.4em 0 .2em}
+h2{font-size:1.12em;margin:1.9em 0 .4em}
+p,li{margin:.45em 0}
+ul{padding-left:1.25em}
+table{border-collapse:collapse;width:100%;font-size:.92em;margin:.6em 0}
+th,td{border-top:1px solid var(--line);padding:9px 6px;text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600}
+.muted{color:var(--muted)}
+.box{background:var(--card);border-radius:12px;padding:12px 16px;margin:1em 0}
+a{color:var(--accent)}
+.fill{background:#ffe08a;color:#000;padding:0 4px;border-radius:4px}
+nav a{margin-right:14px}
+</style>
+</head>
+<body>
+<h1>StratScan privacy policy</h1>
+<p class="muted">Effective 19 December 2026 · applies to the StratScan Android app (com.sainilabs.stratscan), published by sainilabs</p>
+
+<div class="box">
+<p><strong>In short:</strong> StratScan has no account, no ads, no analytics and no tracking. We don't run any server that receives your data. What you put into the app stays on your phone, apart from what the app has to send to the services listed below to work.</p>
+</div>
+
+<p>StratScan ("the app") is made by sainilabs ("we", "us"). This policy explains what information the app handles, where it goes and the choices you have.</p>
+
+<h2>1. Information kept on your phone</h2>
+<ul>
+<li>Your watchlists, tracked trades, paper-trading account, price and indicator alerts, custom scans, trade journal, chart drawings and settings (such as position sizing and portfolio limits).</li>
+<li>If you connect a broker (Upstox, Zerodha Kite, Dhan or Groww): the token you paste in, and for Kite your API key and for Dhan your client ID. StratScan uses them only to fetch market data, never to trade, and keeps them encrypted with a key held in the Android Keystore.</li>
+<li>Market data the app has downloaded (prices, candles, instrument and index lists), saved so the app starts quickly and works when a server is slow.</li>
+<li>The date and time your free trial started, and the last answer from Google Play about your subscription.</li>
+</ul>
+<p>We can't see any of this. It is deleted when you uninstall the app or clear its storage, except the trial date (section 4).</p>
+
+<h2>2. Information sent to other services</h2>
+<p>The app connects straight from your phone to these services. A broker receives requests only if you add its token, and only your chosen data source (More → Connections) is asked for market data. Each service also receives your IP address and the usual technical details of a web request, and handles them under its own privacy policy.</p>
+<table>
+<tr><th>Service</th><th>What it receives</th><th>Why</th></tr>
+<tr><td>National Stock Exchange of India (mcp.nseindia.in, archives.nseindia.com)</td><td>Stock and index symbols, dates, and the app's name and version (for example "StratScan-Android/1.0.25")</td><td>Prices, daily candles, market breadth and index member lists</td></tr>
+<tr><td>Upstox (api.upstox.com, assets.upstox.com) – only if you connect your own Upstox account</td><td>Your access token and the stocks and contracts you look at</td><td>Option chains, and intraday candles and open interest when Upstox is your data source. StratScan doesn't place orders.</td></tr>
+<tr><td>Zerodha Kite (api.kite.trade) – only if you pick Kite as your data source</td><td>Your Kite API key and access token, and the stocks and futures you look at</td><td>Intraday candles, futures open interest and quotes, and Kite's instrument list</td></tr>
+<tr><td>Dhan (api.dhan.co) – only if you pick Dhan as your data source</td><td>Your Dhan client ID and access token, and the stocks and futures you look at. Dhan's public instrument list is downloaded without your token (Dhan serves it from Amazon S3).</td><td>Intraday candles, futures open interest and quotes</td></tr>
+<tr><td>Groww (api.groww.in) – only if you pick Groww as your data source</td><td>Your Groww access token and the stocks and futures you look at</td><td>Intraday candles, futures open interest and quotes</td></tr>
+<tr><td>Google Play billing</td><td>Your purchase of StratScan Pro</td><td>Taking payment and telling the app whether you're subscribed. Google handles your card, UPI or other payment details; we never see them.</td></tr>
+<tr><td>Google Play services: Block Store and Android backup</td><td>The trial start date and last-opened time (two timestamps, nothing else)</td><td>So reinstalling the app doesn't restart the free trial (section 4)</td></tr>
+<tr><td>Google Play services: TrustedTime</td><td>A request for the current time</td><td>Checking the trial against an accurate clock</td></tr>
+</table>
+<p>As the seller, Google Play Console shows us order records for StratScan Pro (order ID, plan, price, date, and the buyer's country and, for tax purposes, state). It also gives us aggregated install statistics, crash reports if you have chosen to share them with developers, and reviews you post. We use these only to run, support and improve the app and to meet tax and legal obligations.</p>
+<p>If you email us, we use your email address and message only to reply to you.</p>
+
+<h2>3. What we don't do</h2>
+<ul>
+<li>We don't sell, rent or share your information.</li>
+<li>No advertising, no analytics or tracking libraries, no advertising ID.</li>
+<li>No access to your location, contacts, photos, files (except a backup file you pick), microphone or camera.</li>
+<li>Notifications (trade, price, scan and R-Factor alerts) are created on your phone; no push service is used.</li>
+</ul>
+
+<h2>4. The free-trial date</h2>
+<p>To stop the 14-day free trial starting again after a reinstall, the app keeps the time your trial started and the time the app was last opened in three places: the app's own storage; Google Play services Block Store, which keeps it after an uninstall when your phone's Google backup is on; and your phone's Google backup (this one small file only – nothing else from the app is backed up). Google encrypts backups end to end where your phone supports it. The record contains no name, email address, phone number or device identifier. It goes away if you reset your phone without restoring a backup, or delete your phone's backup from your Google account.</p>
+
+<h2>5. Backups you make</h2>
+<p>More → Data and backup saves a file wherever you choose (for example Downloads or Google Drive). It contains your watchlists, trades, alerts, scans, journal, drawings and settings, and never your broker tokens, API keys, client IDs or API secret. Where you keep that file and who you share it with is up to you.</p>
+
+<h2>6. Security</h2>
+<p>All connections use HTTPS. Your broker tokens and keys are encrypted on the phone with the Android Keystore, and each is sent only to the broker it belongs to. Because we keep no copy of your data on servers, there is nothing of yours for us to lose in a breach.</p>
+
+<h2>7. Children</h2>
+<p>StratScan is meant for adults (18 and over) and is not directed at children.</p>
+
+<h2>8. Your choices</h2>
+<ul>
+<li>More → Connections → Remove deletes a broker's token and keys from the phone. Clearing the app's storage removes everything. To cut off a token at the broker as well, revoke it or log out in your broker's own app or developer console.</li>
+<li>You can turn alerts off, delete any list, trade or alert, or clear all app data in Android Settings → Apps → StratScan → Storage.</li>
+<li>Uninstalling the app deletes everything it stored on the phone (except the trial date described in section 4).</li>
+<li>You can cancel StratScan Pro at any time in Google Play → Payments &amp; subscriptions → Subscriptions.</li>
+</ul>
+
+<h2>9. Changes to this policy</h2>
+<p>If the app starts handling information differently, we will update this page and change the date at the top before that version of the app is released.</p>
+
+<h2>10. Contact</h2>
+<p>sainilabs · <a href="mailto:sainilabs@gmail.com">sainilabs@gmail.com</a> · India</p>
+</body>
+</html>

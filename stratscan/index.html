@@ -47,7 +47,7 @@ nav a{margin-right:14px}
 <p>The app connects straight from your phone to these services. A broker receives requests only if you add its token, and only your chosen data source (More → Connections) is asked for market data. Each service also receives your IP address and the usual technical details of a web request, and handles them under its own privacy policy.</p>
 <table>
 <tr><th>Service</th><th>What it receives</th><th>Why</th></tr>
-<tr><td>National Stock Exchange of India (mcp.nseindia.in, archives.nseindia.com)</td><td>Stock and index symbols, dates, and the app's name and version (for example "StratScan-Android/1.0.25")</td><td>Prices, daily candles, market breadth and index member lists</td></tr>
+<tr><td>The market-data services the app uses</td><td>Stock and index symbols, dates, and the app's name and version (for example "StratScan-Android/1.0.25")</td><td>Prices, daily candles, market breadth and index member lists</td></tr>
 <tr><td>Upstox (api.upstox.com, assets.upstox.com) – only if you connect your own Upstox account</td><td>Your access token and the stocks and contracts you look at</td><td>Option chains, and intraday candles and open interest when Upstox is your data source. StratScan doesn't place orders.</td></tr>
 <tr><td>Zerodha Kite (api.kite.trade) – only if you pick Kite as your data source</td><td>Your Kite API key and access token, and the stocks and futures you look at</td><td>Intraday candles, futures open interest and quotes, and Kite's instrument list</td></tr>
 <tr><td>Dhan (api.dhan.co) – only if you pick Dhan as your data source</td><td>Your Dhan client ID and access token, and the stocks and futures you look at. Dhan's public instrument list is downloaded without your token (Dhan serves it from Amazon S3).</td><td>Intraday candles, futures open interest and quotes</td></tr>
@@ -57,7 +57,7 @@ nav a{margin-right:14px}
 <tr><td>Google Play services: TrustedTime</td><td>A request for the current time</td><td>Checking the trial against an accurate clock</td></tr>
 </table>
 <p>As the seller, Google Play Console shows us order records for StratScan Pro (order ID, plan, price, date, and the buyer's country and, for tax purposes, state). It also gives us aggregated install statistics, crash reports if you have chosen to share them with developers, and reviews you post. We use these only to run, support and improve the app and to meet tax and legal obligations.</p>
-<p>If you email us, we use your email address and message only to reply to you.</p>
+<p>If you email us, we use your email address and message only to reply to you and fix the problem. When market data isn't loading, the app's Report button opens your own email app with a message to us already filled in: a problem code, the time, the app version, the Android version and the phone model. Nothing is sent until you press send, and you can change or delete any of it first.</p>
 
 <h2>3. What we don't do</h2>
 <ul>
